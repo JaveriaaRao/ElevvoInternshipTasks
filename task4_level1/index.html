@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bodyContainer">
+
+  <!-- Header -->
+  <div class="headerContainer">
+    <h1 class="title">My Tech Blog</h1>
+    <p class="desc">Latest insights, tutorials, and trends in technology.</p>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="searchContainer">
+    <input type="text" id="searchInput" placeholder="Search posts by title...">
+  </div>
+
+  <!-- Category Filter -->
+  <div class="filterContainer">
+    <button class="filterBtn" data-category="all">All</button>
+    <button class="filterBtn" data-category="tech">Tech</button>
+    <button class="filterBtn" data-category="travel">Travel</button>
+    <button class="filterBtn" data-category="food">Food</button>
+  </div>
+
+  <!-- Blog Posts -->
+  <main class="mainCon" id="postContainer">
+    <!-- Post 1 -->
+    <div class="cardCon" data-category="tech">
+      <div class="imgCon">
+        <img src="card7.jpg" alt="Tech Post" class="cardImg">
+      </div>
+      <div class="cardTitlecon">
+        <h2 class="cardtitle">AI Revolution in 2025</h2>
+        <p class="cardDesc">Exploring how AI is reshaping industries and our daily lives.</p>
+        <p class="date">Published: Sep 5, 2025</p>
+      </div>
+    </div>
+
+    <!-- Post 2 -->
+    <div class="cardCon" data-category="tech">
+      <div class="imgCon">
+        <img src="card3.jpg" alt="Tech Post" class="cardImg">
+      </div>
+      <div class="cardTitlecon">
+        <h2 class="cardtitle">The Future of Web Development</h2>
+        <p class="cardDesc">A look into modern frameworks and trends for developers.</p>
+        <p class="date">Published: Sep 1, 2025</p>
+      </div>
+    </div>
+
+    <!-- Post 3 -->
+    <div class="cardCon" data-category="travel">
+      <div class="imgCon">
+        <img src="image1.jpg" alt="Travel Post" class="cardImg">
+      </div>
+      <div class="cardTitlecon">
+        <h2 class="cardtitle">Exploring Silicon Valley</h2>
+        <p class="cardDesc">A traveler’s guide to the hub of innovation and startups.</p>
+        <p class="date">Published: Aug 28, 2025</p>
+      </div>
+    </div>
+
+    <!-- Post 4 -->
+    <div class="cardCon" data-category="food">
+      <div class="imgCon">
+        <img src="image2.jpg" alt="Food Post" class="cardImg">
+      </div>
+      <div class="cardTitlecon">
+        <h2 class="cardtitle">Healthy Meals for Techies</h2>
+        <p class="cardDesc">Quick recipes for developers working late nights.</p>
+        <p class="date">Published: Aug 20, 2025</p>
+      </div>
+    </div>
+
+    <!-- Post 5 -->
+    <div class="cardCon" data-category="tech">
+      <div class="imgCon">
+        <img src="card6.jpg" alt="Tech Post" class="cardImg">
+      </div>
+      <div class="cardTitlecon">
+        <h2 class="cardtitle">Cybersecurity in 2025</h2>
+        <p class="cardDesc">How to protect your data in the digital age.</p>
+        <p class="date">Published: Aug 15, 2025</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pagination -->
+  <div class="pagination" id="pagination"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
